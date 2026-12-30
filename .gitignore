@@ -1,0 +1,27 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Rendered media & temporary Remotion bundles
+out/
+starter-kit/out/
+starter-kit/public/*.mp3
+starter-kit/public/*.wav
+starter-kit/public/*.mp4
+remotion-tmp/
+*.log
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
